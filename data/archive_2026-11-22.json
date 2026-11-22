@@ -1,0 +1,1054 @@
+{
+ "generated_at": "2026-11-22T17:27:47+00:00",
+ "date": "2026-11-22",
+ "sources_total": 14,
+ "sources_failed": [],
+ "articles": [
+  {
+   "title": "Binding of Isaac developer removes AI music from Repentance Plus",
+   "link": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
+   "date": "2026-11-22T17:25:20+00:00",
+   "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto-themed section. They found several audio files with Suno metadata …",
+   "source": "The Verge",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Grok dévoile l’entreprise que la CNIL n’avait pas nommée, Microsoft détaille sa panne géante, la Commission européenne piratée avec ARTEX : on vous raconte la semaine Cyberguerre",
+   "link": "https://www.numerama.com/cyberguerre/2380113-grok-devoile-lentreprise-que-la-cnil-navait-pas-nommee-microsoft-detaille-sa-panne-geante-la-commission-europeenne-piratee-avec-artex-on-vous-raconte-la-semaine-cyberguerre.html",
+   "date": "2026-11-22T17:12:00+00:00",
+   "summary": "Trois actualités à retenir cette semaine dans le cyberespace, une sanction de la CNIL dont l’entreprise visée est restée anonyme moins d’une heure, la panne mondiale de Microsoft dont le rapport préliminaire explique pourquoi Teams a tenu pendant qu’Outlook tombait, et une cyberattaque contre la Commission européenne …",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "cyber",
+   "tags": [
+    "cyberattaque",
+    "attaque"
+   ]
+  },
+  {
+   "title": "VirusTotal’s New Ransomware Detection Catches Malware Missed by All 75 Antivirus Engines",
+   "link": "https://cybersecuritynews.com/virustotal-ransomware-detection/",
+   "date": "2026-11-22T17:11:43+00:00",
+   "summary": "VirusTotal has rolled out a ransomware detection update that checks whether suspicious files actually encrypt user documents during execution. The new checks caught a Python ransomware sample that recorded zero detections across 75 antivirus engines at the time of analysis, showing how behavior checks can expose …",
+   "source": "CyberSecurityNews",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "ransomware",
+    "malware"
+   ]
+  },
+  {
+   "title": "Oppo Find X10 Pro Max vs iPhone 18 Pro : comment choisir le meilleur smartphone ?",
+   "link": "https://www.frandroid.com/versus/3317759_oppo-find-x10-pro-max-vs-iphone-18-pro-comment-choisir-le-meilleur-smartphone",
+   "date": "2026-11-22T17:00:00+00:00",
+   "summary": "Oppo lance en cette fin d'année l'un des smartphones les plus ambitieux qui soient avec son Find X10 Pro Max. Un Android suffisamment musclé pour surpasser l'iPhone 18 Pro ? On étudie ça dans notre nouveau comparatif.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": [
+    "smartphone",
+    "Android"
+   ]
+  },
+  {
+   "title": "iPhone 15 reconditionné à moins de 500 € : comment reconnaître une bonne offre ? [Sponso]",
+   "link": "https://www.frandroid.com/produits-android/smartphone/3302775_iphone-15-reconditionne-a-moins-de-500-e-comment-reconnaitre-une-bonne-offre",
+   "date": "2026-11-22T16:46:12+00:00",
+   "summary": "Comment reconnaître une bonne offre d’iPhone 15 reconditionné ? Exemple à l’appui, avec un modèle de 128 Go en « Très bon état » à 412 euros sur la marketplace d’Orange : prix, batterie, garanties et livraison passés au crible.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Sheherazaad’s Khudgarzi is gorgeous, ‘genre-chaotic’ South Asian folk",
+   "link": "https://www.theverge.com/entertainment/1039762/sheherazaad-khudgarzi-review",
+   "date": "2026-11-22T16:43:32+00:00",
+   "summary": "Sheherazaad started making ripples in the music world a few years ago with her EP Qasr, which was produced by Grammy Award winner Arooj Aftab. Now she's back with Khudgarzi, her reverb-drenched folk-noir debut LP that's primarily sung in Urdu. The instrumentation on Khudgarzi draws on traditional South Asian music …",
+   "source": "The Verge",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Le tensiomètre connecté avec ECG et écran couleur Withings BPM Vision se retrouve en promo pour le Black Friday",
+   "link": "https://www.frandroid.com/bons-plans/3333177_le-tensiometre-connecte-avec-ecg-et-ecran-couleur-withings-bpm-vision-se-retrouve-en-promo-pour-le-black-friday",
+   "date": "2026-11-22T16:25:00+00:00",
+   "summary": "Pour suivre votre santé avec précision, le tensiomètre Withings BPM Vision passe de 178,99 euros à 139,95 euros sur Boulanger pour le Black Friday.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Some of our favorite Switch 2 games are cheaper through Black Friday",
+   "link": "https://www.theverge.com/gadgets/1037313/nintendo-switch-2-game-black-friday-cyber-monday-deal-sale",
+   "date": "2026-11-22T16:14:25+00:00",
+   "summary": "Black Friday is a great time to expand your game library because it’s a chance to catch deals that aren’t normally happening throughout the year. That’s true for Nintendo Switch 2 games, as well. In addition to a $50 off sale on one of its console bundles, Nintendo is also knocking $20 off some of […]",
+   "source": "The Verge",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
+   "link": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
+   "date": "2026-11-22T15:43:04+00:00",
+   "summary": "E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes. [...]",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "breach"
+   ]
+  },
+  {
+   "title": "Lancement de GTA 6, Codes de triches, série Harry Potter qui se fait humilier, le recap Pop Culture de la semaine",
+   "link": "https://www.numerama.com/tech/2380111-lancement-de-gta-6-codes-de-triches-serie-harry-potter-qui-se-fait-humilier-le-recap-pop-culture-de-la-semaine.html",
+   "date": "2026-11-22T15:30:00+00:00",
+   "summary": "Impossible d’y échapper cette semaine : le raz-de-marée GTA 6 écrase toute l’actualité pop culture sur son passage. Entre sa sortie événement sur consoles, les premières astuces pour arpenter Leonida et la liste complète des 61 codes de triche déjà dénichés par les joueurs, le mastodonte de Rockstar monopolise …",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
+   "link": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
+   "date": "2026-11-22T15:15:25+00:00",
+   "summary": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices. [...]",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "Protesters storm Meta offices in India",
+   "link": "https://www.theverge.com/tech/1039732/protesters-storm-meta-offices-in-india",
+   "date": "2026-11-22T15:15:07+00:00",
+   "summary": "Members of the opposition Congress party protested outside Meta's offices in Delhi on Friday and appear to have entered the building in a video shared by CNN. Members of the party's youth wing are demanding the company restore accounts of party leaders and warned of more protests to come. The Congress party has …",
+   "source": "The Verge",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "GTA à Marseille, Quimper et Sète : la sortie de GTA 6 inspire des parodies très françaises",
+   "link": "https://www.01net.com/actualites/gta-a-marseille-quimper-et-sete-la-sortie-de-gta-6-inspire-des-parodies-tres-francaises.html",
+   "date": "2026-11-22T15:13:33+00:00",
+   "summary": "La sortie de GTA 6 inspire bien au-delà des consoles. À Marseille, Quimper ou Sète, des passionnés ont profité de l'événement pour imaginer leur propre version du jeu dans leur ville, avec l'aide de l'intelligence artificielle. Tour d'horizon de ces parodies très locales.",
+   "source": "01net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": [
+    "intelligence artificielle"
+   ]
+  },
+  {
+   "title": "J’ai roulé 2 000 km en Mercedes GLC électrique : le test vérité sur autoroute et en famille",
+   "link": "https://www.frandroid.com/marques/mercedes-benz/3327625_jai-roule-2-000-km-en-mercedes-glc-electrique-le-test-verite-sur-autoroute-et-en-famille",
+   "date": "2026-11-22T15:03:00+00:00",
+   "summary": "Après un premier essai au lancement, nous avons profité des grandes vacances en famille pour remettre à l'épreuve le Mercedes GLC électrique. Un essai approfondi de 2 000 km du nouveau SUV électrique de la marque, avec plusieurs découvertes à la clé.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Nintendo’s Switch 2 console is $50 off for Black Friday",
+   "link": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
+   "date": "2026-11-22T15:00:46+00:00",
+   "summary": "Those hoping to save some cash on a Nintendo Switch 2 can do so starting today, November 22nd, through Saturday, December 5th, giving you plenty of time to think about it after Cyber Monday has passed. For a limited time, Nintendo has knocked $50 off one of its two current console bundles, temporarily rolling back […]",
+   "source": "The Verge",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Black Friday PlayStation 5 : du stock limité de retour sur la PS5 pour jouer à GTA 6",
+   "link": "https://www.frandroid.com/bons-plans/3328407_black-friday-ps5-cest-le-moment-ou-jamais-de-denicher-la-playstation-5-et-plusieurs-accessoires-en-promotion-pour-la-sortie-de-gta-6",
+   "date": "2026-11-22T14:41:24+00:00",
+   "summary": "Pour le Black Friday, la PS5 est en promotion sous forme de pack chez Micromania, avec deux jeux et une seconde manette. Les manettes DualSense, le PlayStation VR2 et plusieurs casques profitent aussi de belles remises chez plusieurs marchands.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Le top des PC portables en promo pour le Black Friday : les modèles gaming et ultraportables qui valent vraiment le coup",
+   "link": "https://www.frandroid.com/bons-plans/3302851_black-friday-le-top-pc-portables-en-promo-laptops-gaming-et-ultraportables",
+   "date": "2026-11-22T14:31:32+00:00",
+   "summary": "Le Black Friday est l'occasion de trouver des PC portables à prix réduit. Cette sélection réunit différents modèles, de l'entrée de gamme à la machine performante pour le gaming. Il y en a donc pour tous les budgets !",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Trois ans après leur sortie, les Beats Studio Buds + sont à moitié prix pendant le Black Friday",
+   "link": "https://www.frandroid.com/bons-plans/3332933_trois-ans-apres-leur-sortie-les-beats-studio-buds-sont-a-moitie-prix-pendant-le-black-friday",
+   "date": "2026-11-22T14:27:00+00:00",
+   "summary": "Grâce à Amazon et au Black Friday, vous pouvez acheter les Beats Studio Buds + pour moins de 90 euros, soit bien moins que les 149,95 euros demandés en 2021 pour les Beats Studio Buds de première génération.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Hausse des prix, vente jusqu’à l’épuisement, fermeture de la liste d’attente : Valve ne suit plus sur la Steam Machine",
+   "link": "https://www.01net.com/actualites/hausse-des-prix-vente-jusqua-lepuisement-fermeture-de-la-liste-dattente-valve-ne-suit-plus-sur-la-steam-machine.html",
+   "date": "2026-11-22T14:11:15+00:00",
+   "summary": "Le modèle 512 Go s'achète désormais librement, tant qu'il reste du stock. Le 2 To n'accepte plus aucune inscription. Et pour la suite, Valve ne garantit plus ni les volumes, ni les tarifs.",
+   "source": "01net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "On a ouvert Règne Delta, l’extension Pokémon qui fait du bien après la folie des 30 ans",
+   "link": "https://www.numerama.com/pop-culture/2378763-on-a-ouvert-regne-delta-lextension-pokemon-qui-fait-du-bien-apres-la-folie-des-30-ans.html",
+   "date": "2026-11-22T14:00:00+00:00",
+   "summary": "Sortie le 6 novembre, l'extension Méga-Évolution – Règne Delta avait la lourde tâche de passer après la tornade des 30 ans de Pokémon. Avec Méga-Rayquaza en tête d'affiche, 141 cartes et une vraie envie de remettre le jeu au centre de la table, elle réussit son pari sans faire de bruit. Et ça fait du bien.",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Amazon brade ce robot aspirateur-laveur Ecovacs à moitié prix pour le Black Friday",
+   "link": "https://www.frandroid.com/bons-plans/3334005_amazon-brade-ce-robot-aspirateur-laveur-ecovacs-a-moitie-prix-pour-le-black-friday",
+   "date": "2026-11-22T13:58:42+00:00",
+   "summary": "Le Deebot T50 Omni Gen3 d'Ecovacs est un robot aspirateur-laveur de 25 000 Pa, ultra-plat à 81 mm et livré avec sa station OMNI tout-en-un. Il est disponible à 234,99 euros au lieu de 499 euros sur Amazon pour le Black Friday.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": [
+    "robot"
+   ]
+  },
+  {
+   "title": "Perseverance et Odyssey en panne : la NASA enchaîne les avaries sur Mars",
+   "link": "https://www.01net.com/actualites/perseverance-et-odyssey-en-panne-la-nasa-enchaine-les-avaries-sur-mars.html",
+   "date": "2026-11-22T13:22:09+00:00",
+   "summary": "Une radio muette sur Perseverance, une roue de réaction figée sur Odyssey : en une semaine, deux missions martiennes de la NASA ont suspendu leur science. Le tout six mois à peine après la perte de MAVEN.",
+   "source": "01net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "How Tamagotchis got us hooked on digital pets",
+   "link": "https://www.theverge.com/podcast/1039716/tamagotchi-history-digital-pets-anniversary",
+   "date": "2026-11-22T13:15:27+00:00",
+   "summary": "If you were are a kid in the late 1990s, there's a near-100 percent chance you either had a Tamagotchi or knew someone who did. The tiny digital pets came out of nowhere and became an overnight sensation, as millions of kids signed up to parent a crying, hungry, constantly dirty creature. Until they went […]",
+   "source": "The Verge",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Your questions about Apple HomeView’s audio, answered",
+   "link": "https://www.theverge.com/tech/1038713/apple-homeview-audio-smart-speaker-spotify-airplay",
+   "date": "2026-11-22T13:11:50+00:00",
+   "summary": "After I published my review of the HomeView, Apple's first smart display, y'all still had a ton of questions about how it works as a smart speaker. So, I spent a bunch more time testing its audio capabilities and support for third-party music apps - and found a few more frustrations along the way. Here […]",
+   "source": "The Verge",
+   "lang": "en",
+   "cat": "tech",
+   "tags": [
+    "Apple"
+   ]
+  },
+  {
+   "title": "J’ai testé le Canon EOS R8 Mark II : le compagnon plein format idéal pour voyager léger",
+   "link": "https://www.frandroid.com/marques/canon/3322121_jai-teste-le-canon-eos-r8-mark-ii-le-compagnon-plein-format-ideal-pour-voyager-leger",
+   "date": "2026-11-22T13:02:00+00:00",
+   "summary": "Longtemps handicapé par l'absence de stabilisation capteur et de joystick, le plus abordable des plein format Canon passe à la vitesse supérieure. Plus complet, toujours aussi léger (546 g) et particulièrement doué en vidéo 4K 60p, il n'a plus grand-chose à envier à la concurrence.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "« Internet cessera de fonctionner sans explication » : attention, le service Quad9 coupe en France ce mardi, vérifiez si vous l’utilisez",
+   "link": "https://www.numerama.com/tech/2379931-internet-cessera-de-fonctionner-sans-explication-attention-le-service-quad9-coupe-en-france-ce-mardi-verifiez-si-vous-lutilisez.html",
+   "date": "2026-11-22T12:31:00+00:00",
+   "summary": "À partir du mardi 24 novembre 2026, le résolveur DNS gratuit Quad9 ne répondra plus aux internautes situés en France. Si vous l’avez configuré sur votre box, votre téléphone ou votre navigateur, puis oublié, il vous reste quelques jours pour le vérifier et le remplacer.",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": [
+    "navigateur"
+   ]
+  },
+  {
+   "title": "La nouvelle CMF Speaker S, une enceinte Bluetooth qui ressemble à une brique de lait, chute sous les 50 € pour le Black Friday",
+   "link": "https://www.frandroid.com/bons-plans/3330351_la-nouvelle-cmf-speaker-s-une-enceinte-bluetooth-qui-ressemble-a-une-brique-de-lait-chute-sous-les-50-e-pour-le-black-friday",
+   "date": "2026-11-22T12:14:00+00:00",
+   "summary": "Avec son design innovant, la CMF Speaker S n'a aucun mal à se démarquer de la concurrence. Cette enceinte Bluetooth lancée le 12 octobre passe sous la barre des 50 euros : Amazon la propose à 49 euros au lieu de 59 euros pendant le Black Friday.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "98 % des satellites grillés en une semaine : le scénario glaçant d’une bombe nucléaire en orbite",
+   "link": "https://www.01net.com/actualites/98-des-satellites-grilles-en-une-semaine-le-scenario-glacant-dune-bombe-nucleaire-en-orbite.html",
+   "date": "2026-11-22T12:12:45+00:00",
+   "summary": "Quatre chercheurs américains ont fait exploser une charge thermonucléaire virtuelle à 500 km au-dessus de l’Atlantique. Une semaine plus tard, l’orbite basse est un cimetière, et aucun blindage actuel n’y aurait changé grand-chose.",
+   "source": "01net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "GLP-1 drugs could have a surprisingly large environmental payoff",
+   "link": "https://arstechnica.com/health/2026/11/glp-1-drugs-could-have-a-surprisingly-large-environmental-payoff/",
+   "date": "2026-11-22T12:07:41+00:00",
+   "summary": "GLP-1 drugs could cut food demand enough to free farmland larger than Italy.",
+   "source": "Ars Technica",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Tesla lance son spectaculaire FSD v15 : pourquoi ces nouveautés vont encore retarder son arrivée en France",
+   "link": "https://www.frandroid.com/marques/tesla/3333971_tesla-lance-son-spectaculaire-fsd-v15-pourquoi-ces-nouveautes-vont-encore-retarder-son-arrivee-en-france",
+   "date": "2026-11-22T11:17:02+00:00",
+   "summary": "Tesla amorce le déploiement de la version 15 de son FSD, sa conduite supervisée, portée par un modèle d'IA dix fois plus massif et une nouvelle visualisation en temps réel. En France, le système demeure interdit, et cette v15 assouplit précisément les garde-fous que l'Europe cherche à durcir.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "title": "Black Friday smartphones : notre guide des meilleures offres sur les iPhone, Galaxy, Pixel et Redmi (jusqu’à -42 %)",
+   "link": "https://www.frandroid.com/bons-plans/3304227_black-friday-smartphones-notre-guide-des-meilleures-offres-iphone-galaxy-pixel-redmi",
+   "date": "2026-11-22T11:06:01+00:00",
+   "summary": "Le Black Friday fait fondre le prix de nombreux smartphones, y compris sur les références les plus récentes du marché. Pour vous éviter de vous perdre au milieu de toutes ces promotions, nous avons fouillé les sites marchands et déniché les meilleures offres pour tous les budgets.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": [
+    "smartphone"
+   ]
+  },
+  {
+   "title": "C’est quoi Stryx AI, cette start-up française qui veut intercepter les drones ?",
+   "link": "https://www.numerama.com/tech/2379779-cest-quoi-stryx-ai-cette-start-up-francaise-qui-veut-intercepter-les-drones.html",
+   "date": "2026-11-22T11:01:00+00:00",
+   "summary": "Qu’est-ce que Stryx AI ? Une start-up française, fondée en 2025 par Armand Thiberge, le créateur de Brevo, qui conçoit des drones chargés d’en intercepter d’autres. Elle vient de lever 7,7 millions d’euros pour les produire en France. Son argument est de rendre l’interception presque aussi bon marché que la cible. …",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "« On sort du laboratoire » : Internet inviolable, GPS infaillible, IRM portable… Thales détaille la révolution du quantique",
+   "link": "https://www.01net.com/actualites/on-sort-du-laboratoire-internet-inviolable-gps-infaillible-irm-portable-thales-detaille-la-revolution-du-quantique.html",
+   "date": "2026-11-22T10:01:31+00:00",
+   "summary": "Thales franchit une nouvelle étape vers un Internet quantique par satellite. Le groupe français va installer un laboratoire au CNES pour tester les communications quantiques entre l’espace et la Terre. À cette occasion, l’industriel est revenu sur les technologies quantiques qui promettent de bouleverser notre vie …",
+   "source": "01net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Florence Pugh, Kristen Stewart… Quelle James Bond girl pour accompagner Robert Pattinson ?",
+   "link": "https://www.numerama.com/pop-culture/2380049-quelle-james-bond-girl-pour-accompagner-robert-pattinson.html",
+   "date": "2026-11-22T10:00:00+00:00",
+   "summary": "Amazon MGM Studios a officialisé ce lundi 16 novembre le choix de Robert Pattinson pour succéder à Daniel Craig dans le rôle de James Bond. Un autre casting est désormais attendu : celui de l'actrice qui incarnera la James Bond girl.",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Cette autre marque chinoise pourrait produire ses voitures électriques en Europe grâce à Stellantis ou Volkswagen",
+   "link": "https://www.01net.com/actualites/cette-autre-marque-chinoise-pourrait-produire-ses-voitures-electriques-en-europe-grace-a-stellantis-ou-volkswagen.html",
+   "date": "2026-11-22T09:32:02+00:00",
+   "summary": "Après Leapmotor et Dongfeng, une autre marque chinoise pourrait profiter des usines européennes pour produire ses voitures électriques. Hongqi étudierait notamment des pistes avec Stellantis et Volkswagen. Une stratégie gagnant-gagnant, mais qui comporte aussi des risques pour les constructeurs historiques.",
+   "source": "01net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Piratage de GTA 6, IPO d’Anthropic et Face Unlock sur iPhone Duo — le récap tech de la semaine",
+   "link": "https://www.numerama.com/pop-culture/2380403-piratage-de-gta-6-ipo-danthropic-et-face-unlock-sur-iphone-duo-le-recap-tech-de-la-semaine.html",
+   "date": "2026-11-22T09:07:00+00:00",
+   "summary": "Cette semaine, GTA 6 était sur toutes les lèvres. Le jeu vidéo de Rockstar Games est enfin arrivé après 13 ans d'attente… et la communauté de l'émulation se bat désormais pour le pirater. En parallèle, la grosse actualité est l'entrée en bourse d'Anthropic, premier géant de l'IA coté à Wall Street. Enfin, Apple a …",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "cyber",
+   "tags": [
+    "piratage"
+   ]
+  },
+  {
+   "title": "Mazda corrige enfin son le gros défaut de sa berline électrique",
+   "link": "https://www.01net.com/actualites/mazda-corrige-enfin-son-le-gros-defaut-de-sa-berline-electrique.html",
+   "date": "2026-11-22T08:58:39+00:00",
+   "summary": "La Mazda 6e souffrait d'un défaut difficile à ignorer face à une concurrence toujours plus performante : sa vitesse de recharge. Le constructeur japonais corrige enfin le tir avec une nouvelle batterie de 78 kWh et une puissance de charge portée à 200 kW. De quoi rendre sa berline électrique nettement plus …",
+   "source": "01net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "« Nous devons respecter les lois américaines » : Google confie son cloud « souverain » à Thales",
+   "link": "https://www.01net.com/actualites/nous-devons-respecter-les-lois-americaines-google-confie-son-cloud-souverain-a-thales.html",
+   "date": "2026-11-22T08:00:04+00:00",
+   "summary": "Devant ses clients européens, le responsable des offres souveraines de Google Cloud l'a admis : son entreprise reste soumise au droit américain. La parade s'appelle Thales, et elle se paierait de 15 à 20 % plus cher.",
+   "source": "01net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": [
+    "Google",
+    "cloud"
+   ]
+  },
+  {
+   "title": "Les ambitions de DS et Alpine se heurtent au mur de la réalité",
+   "link": "https://www.numerama.com/vroom/2379123-les-ambitions-de-ds-et-alpine-se-heurtent-au-mur-de-la-realite.html",
+   "date": "2026-11-22T07:52:00+00:00",
+   "summary": "Les grandes ambitions, c’est bien. Mais l'autonomie avait un prix. DS et Alpine viennent de recevoir la facture. Les deux marques françaises sont au cœur de l'édito de la newsletter Watt Else du 19 novembre 2026.",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Lucid Cosmos : ce nouveau SUV électrique abordable veut faire trembler le Tesla Model Y en Europe",
+   "link": "https://www.01net.com/actualites/lucid-cosmos-nouveau-suv-electrique-abordable-trembler-tesla-model-y-europe.html",
+   "date": "2026-11-22T07:02:24+00:00",
+   "summary": "Lucid est déjà présent en Europe avec la berline Air et le SUV Gravity. Mais ces modèles demeurent extrêmement chers. Pour mieux pénétrer le marché, la marque américaine annonce le Cosmos, un véhicule plus compact et donc moins cher.",
+   "source": "01net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Suivez en direct le 10e vol de la fusée Ariane 6 dans sa version surpuissante pour lancer 36 satellites d’un coup",
+   "link": "https://www.numerama.com/sciences/2375399-suivez-en-direct-le-10e-vol-de-la-fusee-ariane-6-dans-sa-version-surpuissante-pour-lancer-36-satellites-dun-coup.html",
+   "date": "2026-11-22T07:01:00+00:00",
+   "summary": "Ariane 6 doit emporter 36 satellites Amazon Leo pour son 10e vol, le lundi 23 novembre au plus tôt. Le tir arrive huit jours après la perte de 40 satellites de la même constellation sur une fusée américaine Vulcan, et il se suivra en direct.",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Les clients du Crédit Mutuel et du CIC vont payer plus cher pour avoir un compte en banque et une carte bancaire",
+   "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1558321-hf1-cic-credit-mutuel-hausse-frais/",
+   "date": "2026-11-22T06:05:03+00:00",
+   "summary": "Plus de 19 millions de clients ayant un compte en banque au Crédit mutuel ou au CIC vont subir une hausse de leurs frais bancaires à partir du 1ᵉʳ janvier 2027.",
+   "source": "Journal du Net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Une nouvelle forme de pollution s'apprête à faire des ravages au fond des mers et océans",
+   "link": "https://www.journaldunet.com/magazine/1557601-corail-mort/",
+   "date": "2026-11-22T05:55:02+00:00",
+   "summary": "De petites taches colorées découvertes sur des plages japonaises révèlent une pollution capable de repartir en mer et de laisser une trace durable.",
+   "source": "Journal du Net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
+   "link": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
+   "date": "2026-11-22T05:06:55+00:00",
+   "summary": "Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of the stolen requests were flagged as Zero Data Retention, the setting that is supposed to mean a prompt is never stored. …",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
+   "link": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
+   "date": "2026-11-22T05:03:41+00:00",
+   "summary": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it. Ghostscript is the interpreter that many Linux servers use to convert uploaded PDFs, PostScript files, and images into other formats, often without the application calling …",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "OpenRouter Users’ Private AI Chats Possibly Exposed Via Compromised Third-Party Providers",
+   "link": "https://cybersecuritynews.com/openrouter-ai-chat-leaks/",
+   "date": "2026-11-22T03:58:45+00:00",
+   "summary": "OpenRouter has removed three AI hosting providers and revoked Zero Data Retention eligibility for 125 endpoints after researchers found evidence that some providers had been compromised or had failed to follow their data policies. In its November 22 incident notice, OpenRouter said it notified all potentially affected …",
+   "source": "CyberSecurityNews",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "incident"
+   ]
+  },
+  {
+   "title": "Hackers Could Execute Commands on WordPress, Email and Print Servers Through Upload2Shell Flaw",
+   "link": "https://cybersecuritynews.com/upload2shell-flaw/",
+   "date": "2026-11-22T02:43:08+00:00",
+   "summary": "A flaw in Ghostscript let researchers run commands on WordPress, Roundcube webmail, and Linux print servers through routine file processing. The vulnerability, dubbed Upload2Shell and tracked as CVE-2026-125396, affects upstream Ghostscript releases before 10.08.0. It sits in the software’s Type 1 font loader, but the …",
+   "source": "CyberSecurityNews",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "CVE"
+   ]
+  },
+  {
+   "title": "Hackers Exploit Microsoft Entra Connect Health Flaw to Access Admin Emails and Organization Data",
+   "link": "https://cybersecuritynews.com/microsoft-entra-connect-health-flaw/",
+   "date": "2026-11-22T02:03:18+00:00",
+   "summary": "Attackers exploited a flaw in Microsoft Entra Connect Health to read administrator and technical contact email addresses, along with configuration data from affected organizations. A Microsoft customer notice shared on Reddit describes read-only access to those records, not access to inboxes or email messages. …",
+   "source": "CyberSecurityNews",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "exploit"
+   ]
+  },
+  {
+   "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
+   "link": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
+   "date": "2026-11-21T22:59:58+00:00",
+   "summary": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters. [...]",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "breach"
+   ]
+  },
+  {
+   "title": "Review: Godzilla Minus Zero joins the list of truly stellar sequels",
+   "link": "https://arstechnica.com/culture/2026/11/review-godzilla-minus-zero-is-everything-we-could-want-in-a-sequel/",
+   "date": "2026-11-21T22:12:41+00:00",
+   "summary": "Director Takashi Yamazaki ups the ante by pitting Godzilla against one of the monster's greatest foes",
+   "source": "Ars Technica",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Amazon is complaining about NYC Council on shipping labels, too",
+   "link": "https://www.theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label",
+   "date": "2026-11-21T21:59:31+00:00",
+   "summary": "Amazon is leaving no venue unexplored in its fight against the New York City Council and the Delivery Protection Act. The company is now putting labels on shipments claiming that the Council could add up to $5 to any Amazon order. The Delivery Protection Act would effectively ban the sort of third-party arrangements …",
+   "source": "The Verge",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Solution aux satellites fantômes, échec de la fusée Vulcan Centaur, nouvelle navette spatiale – le récap’ sciences de la semaine",
+   "link": "https://www.numerama.com/sciences/2380261-solution-aux-satellites-fantomes-echec-de-la-fusee-vulcan-centaur-nouvelle-navette-spatiale-le-recap-sciences-de-la-semaine.html",
+   "date": "2026-11-21T19:15:00+00:00",
+   "summary": "Foundational Space a validé un mini-miroir permettant de localiser des satellites en panne. L'échec de la fusée Vulcan Centaur pourrait avoir des implications pour d'autres fusées américaines. La navette spatiale Dream Chaser vient d'obtenir le feu vert pour atterrir en Californie. C'est l'heure du récap' scientifique …",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "James Bond : on a classé les films de Daniel Craig du pire au meilleur pour célébrer Robert Pattinson",
+   "link": "https://www.numerama.com/pop-culture/2379985-james-bond-on-a-classe-les-films-de-daniel-craig-du-pire-au-meilleur-film-pour-feter-robert-pattinson.html",
+   "date": "2026-11-21T18:10:00+00:00",
+   "summary": "Alors que Robert Pattinson s’apprête à enfiler le costume de 007 sous la direction de Denis Villeneuve, avec une approche du personnage de James Bond annoncée comme bien plus froide et brutale, l’heure est au bilan définitif pour son prédécesseur. En 15 ans et 5 films, Daniel Craig a dynamité les codes de la saga …",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
+   "date": "2026-11-21T18:01:58+00:00",
+   "summary": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant configuration information. [...]",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "breach",
+    "exploit"
+   ]
+  },
+  {
+   "title": "MCP Server Security: How to Stop Rogue AI Agents",
+   "link": "https://cybersecuritynews.com/mcp-server-security/",
+   "date": "2026-11-21T17:24:13+00:00",
+   "summary": "The Model Context Protocol (MCP) lets AI applications connect to external tools, APIs, and business data through a standardized interface. But every MCP server adds another entry point that attackers can target. MCP server security is becoming an important concern as organizations give AI agents access to increasingly …",
+   "source": "CyberSecurityNews",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "Deux Tesla en FSD bloquées, les mauvais élèves du contrôle technique allemand et les freins à l’achat : le récap Vroom de la semaine",
+   "link": "https://www.numerama.com/vroom/2380109-deux-tesla-en-fsd-bloquees-les-mauvais-eleves-du-controle-technique-allemand-et-les-freins-a-lachat-le-recap-vroom-de-la-semaine.html",
+   "date": "2026-11-21T17:20:00+00:00",
+   "summary": "À la une sur Vroom cette semaine : le FSD fait des miracles mais échoue parfois aussi, MG ne fait pas mieux que Tesla au contrôle technique allemand et la désinformation freine les achats d'électriques.",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Oubliez Samsung, Apple et Xiaomi : ce smartphone Motorola vient de faire tomber deux records dans notre labo",
+   "link": "https://www.01net.com/actualites/oubliez-samsung-apple-et-xiaomi-ce-smartphone-motorola-vient-de-faire-tomber-deux-records-dans-notre-labo.html",
+   "date": "2026-11-21T17:03:28+00:00",
+   "summary": "Avec son nouveau Signature 27, Motorola bouscule la hiérarchie du très haut de gamme en venant défier les ténors habituels d'Apple, Samsung et Xiaomi. Passé sur le banc d'essai du 01lab, ce modèle ambitieux s'offre même le luxe de faire tomber deux records majeurs de notre laboratoire.",
+   "source": "01net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": [
+    "Apple",
+    "smartphone"
+   ]
+  },
+  {
+   "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
+   "link": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
+   "date": "2026-11-21T15:17:27+00:00",
+   "summary": "The BADBOX malware found in a broad range of generic Android TV boxes has returned to large-scale ad-fraud operations following last year's disruptions. [...]",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "title": "FBI reportedly hacked again, this time targeting nationwide police database",
+   "link": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
+   "date": "2026-11-21T14:26:04+00:00",
+   "summary": "FBI systems have reportedly been breached for the second time in two months, this time targeting the agency's National Crime Information Center (NCIC), which is used to share information between local, state, and federal law enforcement agencies. [...]",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "breach"
+   ]
+  },
+  {
+   "title": "CrowdStrike in Talks to Acquire Zscaler in One of the Biggest Cybersecurity Deals Ever",
+   "link": "https://cybersecuritynews.com/crowdstrike-to-acquire-zscaler/",
+   "date": "2026-11-21T13:12:03+00:00",
+   "summary": "CrowdStrike is in talks to acquire Zscaler in a deal that could rank among the largest in cybersecurity history. Bloomberg first reported the discussions on Friday, November 20, citing two people familiar with the matter who said talks were ongoing. The discussions could still end without an agreement. Neither company …",
+   "source": "CyberSecurityNews",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "Les quatre clauses qui rendent une entreprise propriétaire de son logiciel métier sur mesure",
+   "link": "https://www.journaldunet.com/management/direction-generale/1558119-la-propriete-du-code-clause-oubliee-des-contrats-de-developpement-web/",
+   "date": "2026-11-21T13:00:03+00:00",
+   "summary": "La propriété d'un logiciel développé pour l'entreprise se règle dans le contrat. Cession des droits, évolutions, briques réutilisées et accès décident de sa liberté de le faire évoluer.",
+   "source": "Journal du Net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Décodeur, écrans en plus, bouquets : Canal+ annonce une série de hausses pour 2027",
+   "link": "https://www.01net.com/actualites/decodeur-ecrans-en-plus-bouquets-canal-annonce-une-serie-de-hausses-pour-2027.html",
+   "date": "2026-11-21T12:03:10+00:00",
+   "summary": "Canal+ commence à prévenir ses abonnés par e-mail : à partir du 1er janvier 2027, la location du décodeur, les écrans supplémentaires et certains bouquets thématiques verront leur prix grimper. On fait le point sur les options concernées, et sur les moyens de limiter la note.",
+   "source": "01net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "“Race realism” isn’t realistic—and it isn’t good science",
+   "link": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/",
+   "date": "2026-11-21T12:01:13+00:00",
+   "summary": "Modern genetics does not support claims of innate racial differences in intelligence.",
+   "source": "Ars Technica",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
+   "link": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
+   "date": "2026-11-21T11:53:07+00:00",
+   "summary": "A malicious webpage could extract a Meta Muse user's private conversations and stored memories from the assistant without triggering any approval prompt, researchers have shown. The same attack could be extended to reach the credentials Muse stores for the user's connected accounts. The work was a laboratory …",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
+   "link": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
+   "date": "2026-11-21T11:05:53+00:00",
+   "summary": "A malicious OpenPGP key with an unusually long user ID can trigger a critical memory bug in GPGME, the standard library that programs use to work with GnuPG. The GnuPG project warned yesterday that the flaw could be used to steal data from affected applications and has released fixed versions. The bug, tracked as …",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "Samsung Galaxy S27 Ultra : date de sortie, prix, photo… tout savoir sur le smartphone haut de gamme",
+   "link": "https://www.01net.com/actualites/samsung-galaxy-s27-ultra-date-de-sortie-prix-photo-tout-savoir-sur-le-smartphone-haut-de-gamme.html",
+   "date": "2026-11-21T11:03:31+00:00",
+   "summary": "Attendu pour le tout début de l'année 2027, le futur Samsung Galaxy S27 Ultra s'annonce déjà comme un tournant majeur pour le constructeur coréen. Entre un design entièrement repensé, une fiche technique bousculée et une autonomie revue à la hausse, voici tout ce que les premières rumeurs révèlent sur le prochain …",
+   "source": "01net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": [
+    "smartphone"
+   ]
+  },
+  {
+   "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
+   "link": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
+   "date": "2026-11-21T11:03:17+00:00",
+   "summary": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account to write files outside the server's …",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "zero-day"
+   ]
+  },
+  {
+   "title": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS",
+   "link": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
+   "date": "2026-11-21T08:49:20+00:00",
+   "summary": "Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS devices, but conceded that the protection is \"incomplete.\" The feature applies to agentic systems built into iOS 27 and on Android versions where the encrypted …",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
+   "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
+   "date": "2026-11-21T08:49:13+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited Vulnerabilities (KEV), citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-129448 …",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "CVE",
+    "exploit"
+   ]
+  },
+  {
+   "title": "Les personnes nées après 1997 sont de moins en moins intelligentes et la raison est connue, selon le neuroscientifique Jared Cooney Horvath",
+   "link": "https://www.journaldunet.com/management/formation/1557979-bp1-generation-z/",
+   "date": "2026-11-21T06:05:04+00:00",
+   "summary": "Lire un texte, retenir un cours, rester concentré : ces gestes sont au cœur d'un débat sur les jeunes. Les écrans en classe sont mis en cause.",
+   "source": "Journal du Net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Un client escroqué doit désormais être immédiatement remboursé par sa banque, décide la Cour de justice de l'Union européenne",
+   "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1558189-hf1-cjue-fraude-banque/",
+   "date": "2026-11-21T05:55:02+00:00",
+   "summary": "Selon la Banque de France, les conflits entre clients et établissements bancaires se multiplient. Certains clients victimes d'une arnaque bancaire sont indemnisés mais dans d'autres cas les banques refusent de rembourser.",
+   "source": "Journal du Net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "6 Critical F5 BIG-IP Vulnerabilities Could Let Hackers Disrupt Websites and Execute Malicious Code",
+   "link": "https://cybersecuritynews.com/critical-f5-big-ip-vulnerabilities/",
+   "date": "2026-11-21T03:13:03+00:00",
+   "summary": "F5 released emergency fixes for six critical BIG-IP vulnerabilities that could let remote attackers take websites and other services offline without logging in. The flaws affect specific traffic-handling configurations. An attacker who can reach a vulnerable service could crash the BIG-IP process that handles client …",
+   "source": "CyberSecurityNews",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "WhatsApp Android Flaws Could Let Hackers Delete Users’ Files and Expose IP Addresses",
+   "link": "https://cybersecuritynews.com/whatsapp-android-flaws/",
+   "date": "2026-11-21T02:36:55+00:00",
+   "summary": "WhatsApp’s November 2026 security update describes three flaws that could let attackers delete files stored by WhatsApp on Android, expose a user’s IP address, or bypass a security check for Meta AI’s Private Processing service. Of the three, only the IP exposure flaw was flagged for possible abuse. The advisory says …",
+   "source": "CyberSecurityNews",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "14 Best Enterprise Risk Management Tools 2027",
+   "link": "https://cybersecuritynews.com/enterprise-risk-management-tools/",
+   "date": "2026-11-21T01:26:39+00:00",
+   "summary": "Enterprise Risk Management (ERM) tools empower organizations to identify, assess, and mitigate risks amid 2026’s complex, threat-laden business landscape. Evolving rapidly, these platforms harness AI, machine learning, and automation for real-time insights, process streamlining, and holistic coverage of operational …",
+   "source": "CyberSecurityNews",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "Tech Now",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-21T01:00:00+00:00",
+   "summary": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
+   "source": "BBC Technology",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+   "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+   "date": "2026-11-21T00:36:39+00:00",
+   "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption …",
+   "source": "Krebs on Security",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "title": "Can AI really help spot Black Friday deals? We put it to the test",
+   "link": "https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-21T00:06:11+00:00",
+   "summary": "We put four AI models to the test to see if they could save us money on a new TV.",
+   "source": "BBC Technology",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "In a year of AI solving maths problems, an Anthropic worker says he may have cracked the biggest",
+   "link": "https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-20T23:08:57+00:00",
+   "summary": "A mathematician at Anthropic says he used an AI to prove the famed Riemann hypothesis, though verification will take some time.",
+   "source": "BBC Technology",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "GTA 6 sales hit $3.8bn in a single day - the biggest entertainment launch in history",
+   "link": "https://www.bbc.co.uk/news/articles/c9zr5nyv5dj2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-20T22:53:24+00:00",
+   "summary": "The mammoth figure surpasses every video game launch and single-day film box office record.",
+   "source": "BBC Technology",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Tech stock sell-off drags markets down as Anthropic shares slide",
+   "link": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-20T22:42:47+00:00",
+   "summary": "Pressures weighed on US markets, with the S&P 500 and the Dow Jones Industrial Average pushed into correction territory.",
+   "source": "BBC Technology",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Trump FCC declares California isn't allowed to enforce phone service rules",
+   "link": "https://arstechnica.com/tech-policy/2026/11/fcc-orders-california-to-stop-enforcing-phone-service-rules-against-att/",
+   "date": "2026-11-20T22:28:24+00:00",
+   "summary": "FCC preempts state rules that require AT&T to keep offering home phone service.",
+   "source": "Ars Technica",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "SpaceX's Starshield troubles in Ukraine could threaten its broader military business",
+   "link": "https://arstechnica.com/space/2026/11/incoming-house-chair-threatens-spacex-funding-over-ukraine-controversy/",
+   "date": "2026-11-20T22:16:51+00:00",
+   "summary": "\"Explain the changes that were made to the Starshield service in October 2026.\"",
+   "source": "Ars Technica",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Google rolls out new search homepage with AI chat history and no search button",
+   "link": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
+   "date": "2026-11-20T21:58:29+00:00",
+   "summary": "Google search is making it even easier to access AI tools on the search page.",
+   "source": "Ars Technica",
+   "lang": "en",
+   "cat": "tech",
+   "tags": [
+    "Google"
+   ]
+  },
+  {
+   "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
+   "link": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
+   "date": "2026-11-20T21:47:10+00:00",
+   "summary": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
+   "source": "Ars Technica",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "The vibe-coding revolution is coming to all the gadgets",
+   "link": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
+   "date": "2026-11-20T21:30:59+00:00",
+   "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the vibe-hacking of everything, follow David Pierce. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Like so many things with AI, it's not […]",
+   "source": "The Verge",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "‘The show is starting soon. Please turn on your headphones.’",
+   "link": "https://www.theverge.com/tech/1038879/off-broadway-love-me-auracast",
+   "date": "2026-11-20T21:09:49+00:00",
+   "summary": "Up a few concrete steps and through the front door of a 200-year-old row house in New York City, I follow a crowd of people into the 178-seat SoHo Playhouse. As we filter to our seats, ushers hand each person a black drawstring bag with a pair of wired headphones connected to a small Auracast […]",
+   "source": "The Verge",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
+   "date": "2026-11-20T21:03:27+00:00",
+   "summary": "During the last wave of major VMware vCenter security updates, a China-nexus threat group likely already had its next zero-day up its sleeve.",
+   "source": "Dark Reading",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "zero-day"
+   ]
+  },
+  {
+   "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
+   "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+   "date": "2026-11-20T20:59:08+00:00",
+   "summary": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
+   "source": "Ars Technica",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Trump threatens ban on US firms building AI data centres overseas",
+   "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-20T20:54:12+00:00",
+   "summary": "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time.",
+   "source": "BBC Technology",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Watching as a giant star swallowed its neighbor and exploded",
+   "link": "https://arstechnica.com/science/2026/11/astronomers-watched-a-star-spiral-to-its-death-inside-a-giant-companion/",
+   "date": "2026-11-20T20:41:17+00:00",
+   "summary": "A recent brightening turned out to be from a star orbiting inside another.",
+   "source": "Ars Technica",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "NASA’s new Moon plan is taking shape, but some big questions remain",
+   "link": "https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/",
+   "date": "2026-11-20T20:26:33+00:00",
+   "summary": "\"We tend to have a lot of technical discussion and debate. That point will continue to be debated.\"",
+   "source": "Ars Technica",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Prisons get OK to jam contraband phones. CTIA says nearby phones will be jammed too.",
+   "link": "https://arstechnica.com/tech-policy/2026/11/prisons-get-ok-to-jam-contraband-phones-ctia-says-nearby-phones-will-be-jammed-too/",
+   "date": "2026-11-20T19:52:59+00:00",
+   "summary": "CTIA said jamming test showed \"interference... up to two and a half miles away.\"",
+   "source": "Ars Technica",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Army delays detonating \"catastrophically hazardous\" lead azide amid fear, anger",
+   "link": "https://arstechnica.com/science/2026/11/outrage-questions-swirl-as-army-delays-blowing-up-stockpile-of-toxic-lead-azide/",
+   "date": "2026-11-20T19:21:50+00:00",
+   "summary": "Modeling predicts plume of neurotoxic lead could reach up to 100 miles away.",
+   "source": "Ars Technica",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "White House removes cyber-security chief after series of tech outages",
+   "link": "https://www.bbc.co.uk/news/articles/cwz0k3nn5p5mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-20T19:03:56+00:00",
+   "summary": "He has been fired after losing the confidence of new White House chief of staff Stephen Miller, according to reports.",
+   "source": "BBC Technology",
+   "lang": "en",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Bell Canada says 'agentic' hacker stole enterprise customer data",
+   "link": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
+   "date": "2026-11-20T18:51:43+00:00",
+   "summary": "Bell Canada has confirmed that an \"agentic\" threat actor breached its systems on November 17, 2026, and stole enterprise customer data, including information from a system used to order and provision telecommunications circuits. [...]",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "breach"
+   ]
+  },
+  {
+   "title": "In Security, Words Matter as Much as Tools, Maybe More",
+   "link": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
+   "date": "2026-11-20T18:35:40+00:00",
+   "summary": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.",
+   "source": "Dark Reading",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
+   "link": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
+   "date": "2026-11-20T17:57:20+00:00",
+   "summary": "Meta-owned WhatsApp has addressed security vulnerabilities, including one impacting its Android app that it suspects may have been exploited in connection with scam messages. The vulnerability, tracked as CVE-2026-23871 (CVSS score: 3.5), has been described as a case of incomplete validation of external ad-reply URLs …",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "CVE",
+    "exploit"
+   ]
+  },
+  {
+   "title": "Hackers use autonomous AI tool Cairn to find zero-day, take over server",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/",
+   "date": "2026-11-20T17:30:00+00:00",
+   "summary": "Threat actors used the open-source AI penetration-testing framework Cairn to find a previously unknown vulnerability in a medical imaging application. [...]",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "zero-day"
+   ]
+  }
+ ]
+}
