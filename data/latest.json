@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T15:57:28+00:00",
- "date": "2026-12-26",
+ "generated_at": "2026-12-27T16:42:36+00:00",
+ "date": "2026-12-27",
  "sources_total": 14,
  "sources_failed": [
   "01net"
@@ -12,6 +12,281 @@
    "date": "2027-02-09T16:00:00+00:00",
    "summary": "",
    "source": "Dark Reading",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "date": "2026-12-27T16:40:59+00:00",
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "breach"
+   ]
+  },
+  {
+   "title": "Son coût est l’un des indicateurs les plus scrutés par les géants de l’IA : c’est quoi, l’inférence ?",
+   "link": "https://www.numerama.com/tech/2407275-son-cout-obsede-les-geants-de-lia-cest-quoi-linference.html",
+   "date": "2026-12-27T16:35:00+00:00",
+   "summary": "À chaque réponse de ChatGPT, de Claude ou du Chat de Mistral, des puces se mettent au travail dans un data center. Cette étape discrète, appelée inférence, est devenue l'un des grands enjeux économiques de l'IA.",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "title": "Air fryer, four et cuiseur vapeur en un seul appareil : le Ninja Combi tombe à -29 % et cuisine pour 8 personnes",
+   "link": "https://www.frandroid.com/bons-plans/3376101_air-fryer-four-et-cuiseur-vapeur-en-un-seul-appareil-le-ninja-combi-tombe-a-29-et-cuisine-pour-8-personnes",
+   "date": "2026-12-27T16:14:00+00:00",
+   "summary": "Le Ninja Combi est un cuiseur multifonction avec une capacité de 12,5 litres et 12 programmes que vous retrouvez sur Amazon à 199,99 euros au lieu de 279,99 euros.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Nintendo Switch Online : prix, jeux, fonctionnalités, avantages… Tout ce qu’il faut savoir sur le service en ligne de Nintendo",
+   "link": "https://www.frandroid.com/marques/nintendo/1296269_tout-savoir-sur-le-nintendo-switch-online-prix-jeux-avantages-dlc",
+   "date": "2026-12-27T16:02:00+00:00",
+   "summary": "Que l'on ait une Nintendo Switch ou une Nintendo Switch 2, on peut s'abonner au Nintendo Switch Online, un équivalent du Game Pass ou du PlayStation Plus, mais exclusivement réservé à la console phare de Big N. Voici tout ce qu'il faut savoir sur le Nintendo Switch Online.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "date": "2026-12-27T15:37:46+00:00",
+   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": [
+    "breach"
+   ]
+  },
+  {
+   "title": "Honor 600 vs Xiaomi REDMI Note 15 Pro+ 5G : comment choisir le meilleur smartphone milieu de gamme ?",
+   "link": "https://www.frandroid.com/versus/3213401_honor-600-vs-xiaomi-redmi-note-15-pro-5g-comment-choisir-le-meilleur-smartphone-milieu-de-gamme",
+   "date": "2026-12-27T15:03:00+00:00",
+   "summary": "Deux ténors du milieu de gamme s'affrontent aujourd'hui dans le ring du versus Frandroid : le Honor 600, au rapport qualité-prix redoutable, face à l'indéboulonnable REDMI Note 15 Pro+ 5G, valeur sûre du segment. Comment les départager ?",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": [
+    "smartphone",
+    "Android"
+   ]
+  },
+  {
+   "title": "Affiché à -500 €, l’étonnant système home cinéma Sony Bravia Trio sépare ses enceintes pour élargir la scène sonore",
+   "link": "https://www.frandroid.com/bons-plans/3375591_affiche-a-500-e-letonnant-systeme-home-cinema-sony-bravia-trio-separe-ses-enceintes-pour-elargir-la-scene-sonore",
+   "date": "2026-12-27T14:28:00+00:00",
+   "summary": "Avec ses trois enceintes physiques, sa compatibilité Dolby Atmos et DTS:X pour une puissance de 405 W, la Sony Bravia Trio séduit aussi avec son prix de 1 490 euros au lieu de 1 990 euros sur Son-Vidéo.com.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "L’essai du Jaecoo 5 et du Tesla FSD sous le sapin pour plusieurs pays : le récap Vroom de la semaine",
+   "link": "https://www.numerama.com/vroom/2407855-lessai-du-jaecoo-5-et-du-tesla-fsd-sous-le-sapin-pour-plusieurs-pays-le-recap-vroom-de-la-semaine.html",
+   "date": "2026-12-27T14:16:00+00:00",
+   "summary": "À la une sur Vroom cette semaine : Robin partage son avis sur le Jaecoo 5 électrique, un étrange miracle de Noël de Tesla en Suisse et en Allemagne.",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "J’ai conduit un camion électrique de 625 ch : 660 km d’autonomie et un confort de Rolls pour ce Renault Trucks T 780",
+   "link": "https://www.frandroid.com/marques/renault/3373291_jai-conduit-un-camion-electrique-de-625-ch-660-km-dautonomie-et-un-confort-de-rolls-pour-ce-renault-trucks-t-780",
+   "date": "2026-12-27T13:01:00+00:00",
+   "summary": "L'électrification du secteur des transports devient très concrète pour les voitures, mais les poids lourds évoluent eux aussi très vite. Nous nous en sommes rendu compte au volant du Renault Trucks T 780, un camion électrique aux 660 km d'autonomie.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Amazon casse le prix de son duo de caméras Ring 2K, intérieure et extérieure, à 54,99 €",
+   "link": "https://www.frandroid.com/bons-plans/3375737_amazon-casse-le-prix-de-son-duo-de-cameras-ring-2k-interieure-et-exterieure-a-5499-e",
+   "date": "2026-12-27T12:17:00+00:00",
+   "summary": "Le pack Ring Caméra extérieure 2K + Caméra intérieure Plus réunit de quoi surveiller l'extérieur et l'intérieur de son logement. Il est proposé à 54,99 euros au lieu de 79,98 euros sur Amazon.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Comment se faire rembourser un jeu sur Xbox ?",
+   "link": "https://www.frandroid.com/marques/microsoft/818469_comment-se-faire-rembourser-un-jeu-sur-xbox",
+   "date": "2026-12-27T12:02:00+00:00",
+   "summary": "Que ce soit un jeu acheté en version dématérialisée sur le Xbox Store, ou un jeu en version disque, il est possible de se faire rembourser son achat si l'on est déçu. Voici comment faire.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "J’ai testé la chaise ergonomique Sihoo Doro C300 Pro V2 : mon dos dit oui, mes coudes hésitent encore",
+   "link": "https://www.numerama.com/tech/2406311-jai-teste-la-chaise-ergonomique-sihoo-doro-c300-pro-v2-mon-dos-dit-oui-mes-coudes-hesitent-encore.html",
+   "date": "2026-12-27T11:35:00+00:00",
+   "summary": "Que vaut la Sihoo Doro C300 Pro V2 quand on y passe ses journées de travail ? J'ai pu tester ce fauteuil ergonomique bardé de réglages pendant deux semaines, voici mon avis.",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Nos tests de Mistral 5 Nano, un revers pour Meta, une mauvaise passe pour Dreame et une hausse de prix chez Canal+ – le récap des actus tech",
+   "link": "https://www.frandroid.com/actualites-generales/3377581_nos-tests-de-mistral-5-nano-un-revers-pour-meta-une-mauvaise-passe-pour-dreame-et-une-hausse-de-prix-chez-canal-le-recap-des-actus-tech",
+   "date": "2026-12-27T11:00:00+00:00",
+   "summary": "Joyeuses fêtes ! Cette semaine tech a été marquée par nos tests de Mistral 5 Nano, un coup dur pour Meta en Europe et une hausse des prix à venir chez Canal+.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Boulanger retire 200 € sur la tablette Xiaomi Redmi Pad 2 Pro, en pack avec clavier",
+   "link": "https://www.frandroid.com/bons-plans/3376903_boulanger-retire-200-e-sur-la-tablette-xiaomi-redmi-pad-2-pro-en-pack-avec-clavier",
+   "date": "2026-12-27T10:24:00+00:00",
+   "summary": "La Xiaomi Redmi Pad 2 Pro est une tablette milieu de gamme convaincante que l'on a notée 7/10. Aujourd'hui, on la recommande chaudement maintenant qu'elle est proposée dans un pack avec un étui-clavier pour 299,99 euros au lieu de 499,99 euros.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Comment se faire rembourser un jeu PS5 sur le PlayStation Store ?",
+   "link": "https://www.frandroid.com/marques/sony/856623_comment-se-faire-rembourser-un-jeu-playstation-store",
+   "date": "2026-12-27T10:10:00+00:00",
+   "summary": "Le PlayStation Store est la solution la plus simple pour acheter des jeux PS5 dématérialisés. Comme sur la quasi-totalité des boutiques en ligne , il est possible de se faire rembourser un achat, sous certaines conditions. Alors, comment se faire rembourser un jeu PS5 dématérialisé ? Suivez le guide.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Le patron de Mistral tacle Anthropic, Claude publie 222 notes de cryptographie d’un coup et des agents d’OpenAI se prennent pour des poètes : on vous raconte la semaine Cyberguerre",
+   "link": "https://www.numerama.com/cyberguerre/2408475-le-patron-de-mistral-tacle-anthropic-claude-publie-222-notes-de-cryptographie-dun-coup-et-des-agents-dopenai-se-prennent-pour-des-poetes-on-vous-raconte-la-semaine-cyberguerre.html",
+   "date": "2026-12-27T09:30:00+00:00",
+   "summary": "Trois actualités à retenir cette semaine dans le cyberespace, une fronde d'utilisateurs et de concurrents contre la décision d'Anthropic de brider son prochain Claude Opus pour le pré-entraînement d'IA, un dépôt de 222 notes de cryptographie signées Claude que les experts peinent à trier, et des agents d'OpenAI qui …",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": [
+    "IA",
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "Quels sont les meilleurs thermostats connectés en 2026 ?",
+   "link": "https://www.frandroid.com/guide-dachat/322031_thermostats-connectes-temps-dy-penser",
+   "date": "2026-12-27T09:02:00+00:00",
+   "summary": "Ces dernières années, les prix du gaz et de l'électricité ont explosé. Il est ainsi devenu urgent de réduire notre impact écologique et nos factures. Les thermostats intelligents sont des alliés de choix pour faire des économies d'énergie. Découvrez notre sélection des meilleurs thermostats connectés.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Ce PC portable Asus Zenbook A16 noté 9/10 mise sur 48 Go de RAM et un Snapdragon X2 Elite et perd 300 €",
+   "link": "https://www.frandroid.com/bons-plans/3375945_ce-pc-portable-asus-zenbook-a16-note-9-10-mise-sur-48-go-de-ram-et-un-snapdragon-x2-elite-et-perd-300-e",
+   "date": "2026-12-27T08:06:00+00:00",
+   "summary": "L'Asus Zenbook A16 est un PC portable qui coche beaucoup de cases pour un ultraportable haut de gamme. Même son prix se fait plus séduisant puisqu'il passe de 2 499,99 euros à 2 199,99 euros sur Boulanger.",
+   "source": "Frandroid",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack",
+   "link": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
+   "date": "2026-12-27T07:24:54+00:00",
+   "summary": "New Zealand Police believe hackers took information from a vendor-supplied system during a Christmas Eve cyberattack. The vendor and the police Cyber Security Center shut down the affected platform after suspicious activity was detected on December 24. Police Chief Information Officer Matt Winter told RNZ that the …",
+   "source": "CyberSecurityNews",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "On accepte de dépenser sans compter pour une vieille thermique, mais pas pour une électrique",
+   "link": "https://www.numerama.com/vroom/2407917-on-accepte-de-depenser-sans-compter-pour-une-vieille-thermique-mais-pas-pour-une-electrique.html",
+   "date": "2026-12-27T07:18:00+00:00",
+   "summary": "Une vieille thermique du siècle dernier à 15 000 € ? C'est la passion. Une électrique neuve au même prix ? C'est encore trop cher. Cherchez l'erreur. Voilà un édito de la newsletter Watt Else du 24 décembre 2026 qui risque de faire grincer les dents des amateurs de vieilles bagnoles.",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Le gouvernement va prélever 40% sur l'épargne et les comptes oubliés des Français : qui va être concerné ?",
+   "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560705-hf1-prelevement-compte-epargne/",
+   "date": "2026-12-27T06:05:03+00:00",
+   "summary": "Le gouvernement va créer un nouveau prélèvement de 40% sur certains comptes en banque, livrets d'épargne et contrats d'assurance-vie appartenant aux Français. Un remboursement pourra être demandé.",
+   "source": "Journal du Net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Il y a quatre fois plus de décès que de naissances dans cette ville : c'est la pire de France",
+   "link": "https://www.journaldunet.com/magazine/1560703-cd1-solde-naturel-france/",
+   "date": "2026-12-27T05:55:02+00:00",
+   "summary": "En 2025, cette station balnéaire a enregistré 194 naissances pour 815 décès. Elle attire des millions de touristes chaque année, mais les jeunes, eux, ne veulent plus y vivre. Pourquoi ?",
+   "source": "Journal du Net",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": []
+  },
+  {
+   "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
+   "link": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+   "date": "2026-12-27T05:50:22+00:00",
+   "summary": "Security researchers found more than 40 Hugging Face repositories set up to test whether cloud servers that import AI models could run malicious code, reach private services, or expose credentials. In a Dec. 23, 2026 report, JFrog researcher Ofri Ouzan said several clues pointed to fal.ai as the likely target. JFrog …",
+   "source": "CyberSecurityNews",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates",
+   "link": "https://cybersecuritynews.com/kali-linux-2026-4-release/",
+   "date": "2026-12-27T02:25:06+00:00",
+   "summary": "The Kali Linux team released Kali Linux 2026.4 on December 24, 2026, with five additions to its software repositories, 148 package updates, and a move to GNOME 51. The official release announcement also confirms that the main Kali kernel moved from Linux 7.1.5 to 7.2.15. Raspberry Pi images received a separate kernel …",
+   "source": "CyberSecurityNews",
+   "lang": "en",
+   "cat": "cyber",
+   "tags": []
+  },
+  {
+   "title": "Une énigme mathématique vacille, SpaceX récupère le booster du Starship, Mistral met ses IA au service des chercheurs – le récap’ sciences de la semaine",
+   "link": "https://www.numerama.com/sciences/2407587-une-enigme-mathematique-vacille-spacex-recupere-le-booster-du-starship-mistral-met-ses-ia-au-service-des-chercheurs-le-recap-sciences-de-la-semaine.html",
+   "date": "2026-12-26T17:05:00+00:00",
+   "summary": "OpenAI affirme que son IA a démontré un problème mathématique vieux de plus de 60 ans. SpaceX a rattrapé le Super Heavy, le propulseur du Starship, juste après le 16e lancement de la fusée. Mistral veut mettre ses IA les plus avancées entre les mains de tous les chercheurs. C'est le récap' sciences de la semaine sur …",
+   "source": "Numerama",
+   "lang": "fr",
+   "cat": "tech",
+   "tags": [
+    "IA",
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "date": "2026-12-26T16:49:38+00:00",
+   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "source": "BleepingComputer",
    "lang": "en",
    "cat": "cyber",
    "tags": []
@@ -39,16 +314,6 @@
    "tags": []
   },
   {
-   "title": "Test du Narwal V50 Cube : un aspirateur balai léger et bien pensé",
-   "link": "https://www.frandroid.com/produits-android/maison-connectee/aspirateurs-balais-sans-fil/3337103_test-du-narwal-v50-cube-un-aspirateur-balai-leger-et-bien-pense",
-   "date": "2026-12-26T15:02:00+00:00",
-   "summary": "Principalement connue pour ses robots aspirateurs laveurs, la marque Narwal veut également se démarquer sur le marché des aspirateurs balais avec le V50 Cube. La marque mise sur un poids plume, deux batteries et une station compacte capable de vider automatiquement le collecteur. Nous l'avons utilisé au quotidien pour …",
-   "source": "Frandroid",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": []
-  },
-  {
    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
    "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
    "date": "2026-12-26T14:31:40+00:00",
@@ -56,26 +321,6 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cat": "cyber",
-   "tags": []
-  },
-  {
-   "title": "Ce pack Instax mini 13 en promo à moins de 90 € est idéal pour garder des souvenirs des fêtes de fin d’année",
-   "link": "https://www.frandroid.com/bons-plans/3374781_ce-pack-instax-mini-13-en-promo-a-moins-de-90-e-est-ideal-pour-garder-des-souvenirs-des-fetes-de-fin-dannee",
-   "date": "2026-12-26T14:21:00+00:00",
-   "summary": "Commercialisé depuis cette année, l'Instax mini 13 est un petit appareil photo instantané qui a gagné un retardateur. Juste avant Noël, on le retrouve dans un pack complet à 89,99 euros au lieu de 119,99 euros chez Darty et à la Fnac.",
-   "source": "Frandroid",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "Comment configurer le contrôle parental de la Xbox ?",
-   "link": "https://www.frandroid.com/comment-faire/tutoriaux/856049_comment-configurer-le-controle-parental-de-la-xbox",
-   "date": "2026-12-26T14:02:00+00:00",
-   "summary": "Vous souhaitez maîtriser la consommation vidéoludique de votre enfant ? Vous avez une Xbox ? Parfait ! Son système de contrôle parental est l’un des plus complets et précis du secteur du jeu vidéo. Cela le rend un peu complexe, mais pas d'inquiétude : on vous détaille comment configurer le contrôle parental de la Xbox.",
-   "source": "Frandroid",
-   "lang": "fr",
-   "cat": "tech",
    "tags": []
   },
   {
@@ -101,28 +346,6 @@
    "tags": []
   },
   {
-   "title": "J’ai essayé le Jaecoo 5 BEV : pourquoi je vous conseille d’attendre avant d’acheter la « voiture électrique de Jean Reno »",
-   "link": "https://www.frandroid.com/marques/chery/3373693_jai-essaye-le-jaecoo-5-bev-pourquoi-je-vous-conseille-dattendre-avant-dacheter-la-voiture-electrique-de-jean-reno",
-   "date": "2026-12-26T13:03:00+00:00",
-   "summary": "Et dans la catégorie « révélation de l'année », j'ai nommé Jaecoo. C'est ce que je dirais si je présentais une cérémonie d'Awards Musicaux. Mais j'essaie des voitures et, après le succès des Jaecoo 5 et 7 hybrides, j'ai pu prendre le volant du Jaecoo 5 électrique. Est-il aussi convaincant ? J'ai pu le vérifier lors de …",
-   "source": "Frandroid",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "Sony ULT Tower 7 : notée 9/10 et élue meilleure enceinte de soirée 2026 aux Frandroid Awards, la voilà bradée à -38 %",
-   "link": "https://www.frandroid.com/bons-plans/3374953_sony-ult-tower-7-notee-9-10-et-elue-meilleure-enceinte-de-soiree-2026-aux-frandroid-awards-la-voila-bradee-a-38",
-   "date": "2026-12-26T12:36:00+00:00",
-   "summary": "La Sony ULT Tower 7, élue meilleure enceinte de soirée de 2026 lors des Frandroid Awards, est en promotion sur Amazon. Lancée à 799 euros, elle s'affiche désormais à 499 euros.",
-   "source": "Frandroid",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": [
-    "Android"
-   ]
-  },
-  {
    "title": "Harry Potter : où revoir la saga des films en France avant la série HBO ?",
    "link": "https://www.numerama.com/pop-culture/2407329-harry-potter-ou-revoir-la-saga-des-film-en-france-avant-la-serie-hbo.html",
    "date": "2026-12-26T12:24:00+00:00",
@@ -131,30 +354,6 @@
    "lang": "fr",
    "cat": "tech",
    "tags": []
-  },
-  {
-   "title": "Nintendo Switch 2 : comment configurer le contrôle parental ?",
-   "link": "https://www.frandroid.com/marques/nintendo/743512_nintendo-switch-comment-configurer-le-controle-parental",
-   "date": "2026-12-26T12:02:00+00:00",
-   "summary": "Vous avez offert une Switch 1 ou 2 à votre enfant et vous souhaitez garder un œil sur son activité ? Pour vous rassurer et assurer sa sécurité en ligne si vous profitez d’un abonnement Switch Online, on vous explique comment bien configurer la console.",
-   "source": "Frandroid",
-   "lang": "fr",
-   "cat": "cyber",
-   "tags": [
-    "sécurité"
-   ]
-  },
-  {
-   "title": "J’ai testé le Sharp 65JP7765E : un Mini LED pas cher qui choisit des couleurs justes plutôt que la puissance",
-   "link": "https://www.frandroid.com/marques/sharp/3362831_jai-teste-le-sharp-65jp7765e-un-mini-led-pas-cher-qui-choisit-des-couleurs-justes-plutot-que-la-puissance",
-   "date": "2026-12-26T10:58:00+00:00",
-   "summary": "Sharp décline sa série JP avec un Mini LED QLED de 65 pouces sous Google TV, vendu 533 euros chez Conforama. Mes mesures montrent une colorimétrie remarquable pour ce prix. En revanche, la luminosité est modeste et la dalle plafonne à 60 Hz.",
-   "source": "Frandroid",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": [
-    "Google"
-   ]
   },
   {
    "title": "« Si vous perdez votre téléphone » : Google publie une copieuse liste de conseils de fin d’année, et certains peuvent sauver votre compte",
@@ -169,26 +368,6 @@
    ]
   },
   {
-   "title": "JBL SB550 MK2 à -40 % : cette barre de son avec caisson est un sérieux boost pour votre TV",
-   "link": "https://www.frandroid.com/bons-plans/3375861_jbl-sb550-mk2-a-40-cette-barre-de-son-avec-caisson-est-un-serieux-boost-pour-votre-tv",
-   "date": "2026-12-26T10:36:00+00:00",
-   "summary": "Grâce à la JBL SB550 MK2, vous allez pouvoir donner un sérieux boost à votre installation sonore. Outre la présence d'un caisson de basses, la barre de son est compatible avec les JBL Flip 7. En ce moment, elle perd 40 % de son prix chez Boulanger.",
-   "source": "Frandroid",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "Comment convertir un eBook pour Kindle ?",
-   "link": "https://www.frandroid.com/marques/amazon/1652973_comment-convertir-un-ebook-pour-amazon-kindle",
-   "date": "2026-12-26T10:01:00+00:00",
-   "summary": "Vous avez une Kindle et souhaitez y lire des e-books qui ne sont pas au format AZW d’Amazon. Nous allons vous expliquer comment convertir un e-book pour Kindle avec le logiciel Calibre.",
-   "source": "Frandroid",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": []
-  },
-  {
    "title": "« J’espère que ce sera utile » : le créateur de Claude Code affirme avoir transformé sa façon d’utiliser son propre outil et partage ses conseils pour lui déléguer (presque) tout",
    "link": "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
    "date": "2026-12-26T09:11:24+00:00",
@@ -198,18 +377,6 @@
    "cat": "tech",
    "tags": [
     "cloud"
-   ]
-  },
-  {
-   "title": "Quels sont les meilleurs dumbphones de 2026 ? Notre sélection",
-   "link": "https://www.frandroid.com/guide-dachat/3224065_meilleurs-dumbphones-quel-telephone-portable-basique-choisir",
-   "date": "2026-12-26T09:02:00+00:00",
-   "summary": "Les « dumbphones », aussi appelés téléphones basiques ou téléphones sans internet, sont les ancêtres du smartphone. Pour la plupart dépourvus d'accès à internet, d'applications ou même d'écran tactile, ils ont encore leur rôle à jouer. Quel est le meilleur dumbphone en 2026 ? Quel téléphone basique 4G acheter selon …",
-   "source": "Frandroid",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": [
-    "smartphone"
    ]
   },
   {
@@ -226,52 +393,10 @@
    ]
   },
   {
-   "title": "TCL 65C89L : ce grand TV Mini LED lumineux noté 8/10 perd plus de 500 € de son prix",
-   "link": "https://www.frandroid.com/bons-plans/3375641_tcl-65c89l-ce-grand-tv-mini-led-lumineux-note-8-10-perd-plus-de-500-e-de-son-prix",
-   "date": "2026-12-26T08:29:00+00:00",
-   "summary": "Au mois de mai, TCL a affiné sa gamme de TV haut de gamme avec l'arrivée du C89L, un téléviseur qui se décline en plusieurs formats, dont cette version de 65 pouces proposée pour 500 euros de moins grâce à Son-Vidéo.com.",
-   "source": "Frandroid",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": []
-  },
-  {
    "title": "Prévoyez une nuit blanche : la saison 5 de La Chronique des Bridgerton arrivera en un seul bloc sur Netflix, voici les premières images et la date de sortie",
    "link": "https://www.numerama.com/pop-culture/2408405-prevoyez-une-nuit-blanche-la-saison-5-de-la-chronique-des-bridgerton-arrivera-en-un-seul-bloc-sur-netflix-voici-les-premieres-images-et-la-date-de-sortie.html",
    "date": "2026-12-26T08:19:46+00:00",
    "summary": "Netflix a profité de Noël pour présenter le nouveau couple de sa romance en costumes. La plateforme annonce aussi un changement bienvenu, avec huit épisodes disponibles dès le premier jour.",
-   "source": "Numerama",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "Test Oppo Pad 5 Pro : un monstre de puissance à prix cassé, mais sans OLED",
-   "link": "https://www.frandroid.com/marques/oppo/3350905_test-oppo-pad-5-pro-un-monstre-de-puissance-a-prix-casse-mais-sans-oled",
-   "date": "2026-12-26T08:00:00+00:00",
-   "summary": "Équipée de la puce Qualcomm haut de gamme de 2026, la nouvelle tablette grand format de Oppo permet de profiter des loisirs numériques dans d'excellentes conditions.",
-   "source": "Frandroid",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "Pas de répit pour les PV : malgré le piratage du site des amendes et l’impossibilité de payer en ligne, la majoration court toujours",
-   "link": "https://www.numerama.com/cyberguerre/2408395-pas-de-repit-pour-les-pv-malgre-le-piratage-du-site-des-amendes-et-limpossibilite-de-payer-en-ligne-la-majoration-court-toujours.html",
-   "date": "2026-12-26T07:58:13+00:00",
-   "summary": "Le paiement en ligne des amendes est suspendu depuis le 24 décembre 2026, après la diffusion de données liées à 2,7 millions de contraventions. Les délais de paiement, eux, n'ont pas bougé.",
-   "source": "Numerama",
-   "lang": "fr",
-   "cat": "cyber",
-   "tags": [
-    "piratage"
-   ]
-  },
-  {
-   "title": "Vous avez reçu de l’argent ou une carte cadeau à Noël ? Ne faites pas cette erreur",
-   "link": "https://www.numerama.com/tech/2147747-vous-avez-recu-de-largent-ou-une-carte-cadeau-a-noel-ne-faites-pas-cette-erreur.html",
-   "date": "2026-12-26T07:00:00+00:00",
-   "summary": "Une enveloppe, un virement, une carte cadeau, et déjà trois onglets ouverts sur des fiches produits. Avant de valider le panier, prenez deux minutes, car il est très facile de mal dépenser son argent de Noël.",
    "source": "Numerama",
    "lang": "fr",
    "cat": "tech",
@@ -303,16 +428,6 @@
    "date": "2026-12-26T05:55:03+00:00",
    "summary": "Vous ignorez peut-être qu'un objet de votre quotidien a été créé dans votre département. Grâce à cette carte, les inventions n'auront aucun secret pour vous.",
    "source": "Journal du Net",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "En plein Noël, Alpine demande l’arrêt immédiat de ses A390 pour un risque d’incendie",
-   "link": "https://www.numerama.com/vroom/2408357-en-plein-noel-alpine-demande-larret-immediat-de-ses-a390-pour-un-risque-dincendie.html",
-   "date": "2026-12-26T05:12:00+00:00",
-   "summary": "Par précaution, Alpine a demandé aux propriétaires d'A390 d’arrêter de rouler, à cause d’un défaut possible de l’onduleur arrière qui pourrait provoquer un incendie. Les premiers appels sont arrivés ce jeudi 24 décembre, le jour du réveillon.",
-   "source": "Numerama",
    "lang": "fr",
    "cat": "tech",
    "tags": []
@@ -382,16 +497,6 @@
    ]
   },
   {
-   "title": "J’ai testé la conduite assistée de Volkswagen en Chine : loin d’être larguée, elle ose même forcer le passage comme un local",
-   "link": "https://www.numerama.com/vroom/2406879-jai-teste-la-conduite-assistee-de-volkswagen-en-chine-loin-detre-larguee-elle-ose-meme-forcer-le-passage-comme-un-local.html",
-   "date": "2026-12-25T17:17:00+00:00",
-   "summary": "Lors d’un déplacement à Xiamen, j’ai pris la place du conducteur dans trois nouveaux modèles prévus pour la Chine : ID. AURA T6, ID. UNYX 08 et ID. ERA 5X, mais j’ai laissé les véhicules conduire pour moi. Un bilan à deux vitesses entre démarrage capricieux et vraie claque sur la suite du parcours.",
-   "source": "Numerama",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": []
-  },
-  {
    "title": "How Selective Reel-to-Reel Electroplating Reduces Precious Metal Costs in Connector Manufacturing",
    "link": "https://cybersecuritynews.com/how-selective-reel-to-reel-electroplating-reduces-precious-metal-costs-in-connector-manufacturing/",
    "date": "2026-12-25T17:15:52+00:00",
@@ -400,277 +505,6 @@
    "lang": "en",
    "cat": "cyber",
    "tags": []
-  },
-  {
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "date": "2026-12-25T15:53:47+00:00",
-   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today …",
-   "source": "The Hacker News",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": []
-  },
-  {
-   "title": "Japan’s My Number Portal Breach May Expose 300,000 People’s Data and Bank Account Numbers",
-   "link": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
-   "date": "2026-12-25T15:23:10+00:00",
-   "summary": "Japan’s Digital Agency said on December 25 that a cyberattack on two application systems connected to Mynaportal may have exposed personal information belonging to about 300,000 people. Names and addresses account for most of the potential exposure. The agency’s incident notice said the records may also contain …",
-   "source": "CyberSecurityNews",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": [
-    "breach",
-    "incident"
-   ]
-  },
-  {
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-   "date": "2026-12-25T15:21:32+00:00",
-   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": []
-  },
-  {
-   "title": "China warns of global economic chaos over US chip law",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-25T14:01:20+00:00",
-   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "source": "BBC Technology",
-   "lang": "en",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "Harry Potter sur HBO vs les films : 5 scènes majeures qui changent déjà tout dès les deux premiers épisodes",
-   "link": "https://www.numerama.com/pop-culture/2406567-harry-potter-sur-hbo-vs-les-films-5-scenes-majeures-qui-changent-deja-tout-des-les-deux-premiers-episodes.html",
-   "date": "2026-12-25T13:20:00+00:00",
-   "summary": "C’était la grande crainte des fans à l’annonce de la série : assister à un simple copier-coller plan par plan du film Harry Potter à l’école des sorciers. Nous avons vu les deux premiers épisodes en avant-première, avant leur mise en ligne sur HBO Max ce vendredi 25 décembre 2026, et cette crainte peut retomber.",
-   "source": "Numerama",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs",
-   "link": "https://cybersecuritynews.com/kfc-japan-data-breach/",
-   "date": "2026-12-25T12:45:18+00:00",
-   "summary": "Kentucky Fried Chicken Japan says customer details and prepaid KFC Card PINs may have been stolen after someone gained unauthorized access to a cloud analytics service run by an outside vendor. The company is reviewing information on up to 17.45 million KFC app members. That figure describes the scope of the …",
-   "source": "CyberSecurityNews",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": [
-    "breach"
-   ]
-  },
-  {
-   "title": "Comment activer sa carte-cadeau Netflix ?",
-   "link": "https://www.numerama.com/pop-culture/807775-comment-utiliser-ma-carte-cadeau-netflix.html",
-   "date": "2026-12-25T12:20:00+00:00",
-   "summary": "On vous a offert une carte-cadeau pour regarder Netflix ? Voilà comment l'activer en ligne, combien de temps elle vous permet de tenir selon votre forfait et quoi faire si vous êtes déjà abonné.",
-   "source": "Numerama",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-   "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-   "date": "2026-12-25T11:00:28+00:00",
-   "summary": "This holiday season, give the gift of repairability.",
-   "source": "Ars Technica",
-   "lang": "en",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-   "date": "2026-12-25T10:01:01+00:00",
-   "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten …",
-   "source": "The Hacker News",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": []
-  },
-  {
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "date": "2026-12-25T09:15:38+00:00",
-   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client …",
-   "source": "The Hacker News",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": []
-  },
-  {
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "date": "2026-12-25T06:53:34+00:00",
-   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that …",
-   "source": "The Hacker News",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": [
-    "CVE"
-   ]
-  },
-  {
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "date": "2026-12-25T06:09:38+00:00",
-   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's …",
-   "source": "The Hacker News",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": []
-  },
-  {
-   "title": "Aides sociales : les salariés et les fonctionnaires seront moins éligibles à la prime d'activité et au RSA en 2027",
-   "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560697-hf1-salaries-fonctionnaires-aides/",
-   "date": "2026-12-25T06:05:02+00:00",
-   "summary": "Le calcul d'une ligne inscrite sur toutes les fiches de paie des salariés et des fonctionnaires risque de changer. Une modification qui ferait baisser le montant de la prime d'activité ou du RSA que leur verse la Caisse d'allocations familiales (CAF).",
-   "source": "Journal du Net",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "Cette option de Google Maps permet à quelqu'un de voir où vous êtes, même quand l'application est fermée",
-   "link": "https://www.journaldunet.com/magazine/1560695-cd1-option-google-maps/",
-   "date": "2026-12-25T05:55:02+00:00",
-   "summary": "C'est une fonctionnalité méconnue de Google Maps. Elle permet à une personne de suivre en permanence vos déplacements.",
-   "source": "Journal du Net",
-   "lang": "fr",
-   "cat": "tech",
-   "tags": [
-    "Google"
-   ]
-  },
-  {
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "date": "2026-12-25T05:46:28+00:00",
-   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein …",
-   "source": "The Hacker News",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": []
-  },
-  {
-   "title": "Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled",
-   "link": "https://cybersecuritynews.com/zero-click-airdrop-attack/",
-   "date": "2026-12-25T03:56:08+00:00",
-   "summary": "A zero-click AirDrop attack that took control of an iPhone even though the device was set to Contacts Only. An iPhone 18 Pro running iOS 27.3 received and opened a PDF without anyone touching the screen. The attack was a lab demonstration. Calif did not report finding it in use against iPhone owners. Apple had […] The …",
-   "source": "CyberSecurityNews",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": []
-  },
-  {
-   "title": "Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root",
-   "link": "https://cybersecuritynews.com/debian-anacron-backdoor/",
-   "date": "2026-12-25T02:41:25+00:00",
-   "summary": "Google Security has uncovered a backdoor in Anacron, a Linux utility that runs scheduled tasks missed while a computer was switched off. The code was introduced in December 2025 and shipped in versions 2.3-46 through 2.3-53. It can execute a specific 4 KB payload as root, the account with full control of the system. …",
-   "source": "CyberSecurityNews",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": []
-  },
-  {
-   "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-   "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-   "date": "2026-12-24T21:52:25+00:00",
-   "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
-   "source": "The Verge",
-   "lang": "en",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "date": "2026-12-24T20:35:45+00:00",
-   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": [
-    "breach"
-   ]
-  },
-  {
-   "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-   "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-   "date": "2026-12-24T18:44:38+00:00",
-   "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-   "source": "Ars Technica",
-   "lang": "en",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident",
-   "link": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
-   "date": "2026-12-24T17:33:56+00:00",
-   "summary": "CSB Bank disclosed on December 24, 2026, that it had detected unauthorized transactions in some customer accounts and suspected a cyber incident was behind them. The Kerala-based private lender temporarily suspended some digital banking services after detecting the activity. It said those services were back online …",
-   "source": "CyberSecurityNews",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": [
-    "incident"
-   ]
-  },
-  {
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T16:40:54+00:00",
-   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "source": "BBC Technology",
-   "lang": "en",
-   "cat": "tech",
-   "tags": []
-  },
-  {
-   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "date": "2026-12-24T16:13:17+00:00",
-   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
-   "source": "The Verge",
-   "lang": "en",
-   "cat": "tech",
-   "tags": [
-    "Linux",
-    "Windows"
-   ]
-  },
-  {
-   "title": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes",
-   "link": "https://cybersecuritynews.com/hackers-target-trucking-firms/",
-   "date": "2026-12-24T16:03:50+00:00",
-   "summary": "Hackers are targeting European trucking and logistics firms with Android spyware that can redirect incoming calls, including automated calls that read out one-time security codes. The malware, a new version of CorpMDM, was disguised as a freight-exchange app. The same campaign used a fake fleet-tracking download to …",
-   "source": "CyberSecurityNews",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "date": "2026-12-24T16:02:30+00:00",
-   "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings …",
-   "source": "The Hacker News",
-   "lang": "en",
-   "cat": "cyber",
-   "tags": [
-    "exploit",
-    "zero-day"
-   ]
   }
  ]
 }
